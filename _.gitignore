@@ -1,0 +1,15 @@
+# data (download from Kaggle)
+train.csv
+test.csv
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# editor / system
+.vscode/
+.idea/
+.DS_Store

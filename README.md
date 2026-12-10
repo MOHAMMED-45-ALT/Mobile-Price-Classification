@@ -1,6 +1,6 @@
 # Mobile Price Classification
 
-Data Mining course project. The goal is to predict the price range of a phone (0 Low, 1 Medium, 2 High, 3 Very high) from its specs like RAM, battery power, screen size, etc.
+The goal is to predict the price range of a phone (0 Low, 1 Medium, 2 High, 3 Very high) from its specs like RAM, battery power, screen size, etc.
 
 ## Dataset
 
